@@ -1,0 +1,143 @@
+/* --------------------------------------------- */
+/*   FIEL STORE — Tela de Login                  */
+/* --------------------------------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root{
+  --bg:#000000;           /* fundo preto */
+  --panel:#0d0d0d;        /* card escuro */
+  --text:#ffffff;         /* branco */
+  --gray:#b5b5b5;
+  --accent:#cd0000;       /* vermelho Corinthians */
+  --accent-hover:#ff1a1a;
+  --radius:12px;
+  --shadow:0 0 15px rgba(255,255,255,0.05);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Inter", sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  display:flex;
+  height:100vh;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+/* Container geral */
+.auth-container-log{
+  width:100%;
+  max-width:420px;
+}
+
+/* Card */
+.auth-card{
+  background:var(--panel);
+  padding:35px;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  border:1px solid #1a1a1a;
+}
+
+/* Cabeçalho */
+.auth-header{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.auth-header h1{
+  font-size:1.3rem;
+  font-weight:700;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  color:var(--text);
+}
+
+.auth-header p{
+  font-size:0.9rem;
+  color:var(--gray);
+  margin-top:6px;
+}
+
+/* Formulário */
+.auth-form{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.form-group{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+label{
+  font-size:0.9rem;
+  color:var(--gray);
+}
+
+input{
+  padding:12px;
+  border-radius:var(--radius);
+  border:1px solid #222;
+  background:#111;
+  color:var(--text);
+  outline:none;
+  transition:0.2s;
+}
+
+input:focus{
+  border-color:var(--accent);
+}
+
+/* Botão */
+.btn-primary{
+  padding:12px;
+  background:var(--accent);
+  color:#fff;
+  font-weight:600;
+  border:none;
+  border-radius:var(--radius);
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.btn-primary:hover{
+  background:var(--accent-hover);
+}
+
+/* Links */
+.auth-links{
+  text-align:center;
+  margin-top:15px;
+  font-size:0.9rem;
+}
+
+.auth-links a{
+  color:var(--accent);
+  text-decoration:none;
+  font-weight:600;
+}
+
+.auth-links a:hover{
+  text-decoration:underline;
+}
+
+/* Mensagens de retorno */
+.message{
+  margin-top:15px;
+  text-align:center;
+  font-size:0.9rem;
+  min-height:20px;
+}
